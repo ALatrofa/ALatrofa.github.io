@@ -1,0 +1,250 @@
+iso_3,Country Name,BEPS_Member
+AFG,Afghanistan,Not a member
+ALB,Albania,Member
+DZA,Algeria,Not a member
+ASM,American Samoa,Not a member
+AND,Andorra,Member
+AGO,Angola,Member
+AIA,Anguilla,Member
+ATA,Antarctica,Not a member
+ATG,Antigua and Barbuda,Member
+ARG,Argentina,Member
+ARM,Armenia,Member
+ABW,Aruba,Member
+AUS,Australia,Member
+AUT,Austria,Member
+AZE,Azerbaijan,Member
+BHS,Bahamas,Member
+BHR,Bahrain,Member
+BGD,Bangladesh,Not a member
+BRB,Barbados,Member
+BLR,Belarus,Member
+BEL,Belgium,Member
+BLZ,Belize,Member
+BEN,Benin,Member
+BMU,Bermuda,Member
+BTN,Bhutan,Not a member
+BOL,"Bolivia, Plurinational State of",Not a member
+BES,"Bonaire, Sint Eustatius and Saba",Not a member
+BIH,Bosnia and Herzegovina,Member
+BWA,Botswana,Member
+BVT,Bouvet Island,Not a member
+BRA,Brazil,Member
+IOT,British Indian Ocean Territory,Not a member
+BRN,Brunei Darussalam,Member
+BGR,Bulgaria,Member
+BFA,Burkina Faso,Member
+BDI,Burundi,Not a member
+CPV,Cabo Verde,Member
+KHM,Cambodia,Not a member
+CMR,Cameroon,Member
+CAN,Canada,Member
+CYM,Cayman Islands,Member
+CAF,Central African Republic,Not a member
+TCD,Chad,Not a member
+CHL,Chile,Member
+CHN,China,Member
+CXR,Christmas Island,Not a member
+CCK,Cocos (Keeling) Islands,Not a member
+COL,Colombia,Member
+COM,Comoros,Not a member
+COG,Congo,Member
+COD,"Congo, The Democratic Republic of the",Member
+COK,Cook Islands,Member
+CRI,Costa Rica,Member
+HRV,Croatia,Member
+CUB,Cuba,Not a member
+CUW,Curaçao,Member
+CYP,Cyprus,Not a member
+CZE,Czechia,Member
+CIV,Côte d'Ivoire,Member
+DNK,Denmark,Member
+DJI,Djibouti,Member
+DMA,Dominica,Member
+DOM,Dominican Republic,Member
+ECU,Ecuador,Not a member
+EGY,Egypt,Member
+SLV,El Salvador,Not a member
+GNQ,Equatorial Guinea,Not a member
+ERI,Eritrea,Not a member
+EST,Estonia,Member
+SWZ,Eswatini,Member
+ETH,Ethiopia,Not a member
+FLK,Falkland Islands (Malvinas),Not a member
+FRO,Faroe Islands,Member
+FJI,Fiji,Member
+FIN,Finland,Member
+FRA,France,Member
+GUF,French Guiana,Not a member
+PYF,French Polynesia,Not a member
+ATF,French Southern Territories,Not a member
+GAB,Gabon,Member
+GMB,Gambia,Not a member
+GEO,Georgia,Member
+DEU,Germany,Member
+GHA,Ghana,Not a member
+GIB,Gibraltar,Member
+GRC,Greece,Member
+GRL,Greenland,Member
+GRD,Grenada,Member
+GLP,Guadeloupe,Not a member
+GUM,Guam,Not a member
+GTM,Guatemala,Member
+GGY,Guernsey,Member
+GIN,Guinea,Not a member
+GNB,Guinea-Bissau,Not a member
+GUY,Guyana,Not a member
+HTI,Haiti,Member
+HMD,Heard Island and McDonald Islands,Not a member
+VAT,Holy See (Vatican City State),Not a member
+HND,Honduras,Member
+HKG,Hong Kong,Member
+HUN,Hungary,Member
+ISL,Iceland,Member
+IND,India,Member
+IDN,Indonesia,Member
+IRN,"Iran, Islamic Republic of",Not a member
+IRQ,Iraq,Not a member
+IRL,Ireland,Member
+IMN,Isle of Man,Member
+ISR,Israel,Member
+ITA,Italy,Member
+JAM,Jamaica,Member
+JPN,Japan,Member
+JEY,Jersey,Member
+JOR,Jordan,Member
+KAZ,Kazakhstan,Member
+KEN,Kenya,Member
+KIR,Kiribati,Not a member
+PRK,"Korea, Democratic People's Republic of",Not a member
+KOR,"Korea, Republic of",Member
+KWT,Kuwait,Member
+KGZ,Kyrgyzstan,Not a member
+LAO,Lao People's Democratic Republic,Not a member
+LVA,Latvia,Member
+LBN,Lebanon,Not a member
+LSO,Lesotho,Not a member
+LBR,Liberia,Member
+LBY,Libya,Not a member
+LIE,Liechtenstein,Member
+LTU,Lithuania,Member
+LUX,Luxembourg,Member
+MAC,Macao,Member
+MDG,Madagascar,Not a member
+MWI,Malawi,Not a member
+MYS,Malaysia,Member
+MDV,Maldives,Member
+MLI,Mali,Not a member
+MLT,Malta,Member
+MHL,Marshall Islands,Not a member
+MTQ,Martinique,Not a member
+MRT,Mauritania,Member
+MUS,Mauritius,Member
+MYT,Mayotte,Not a member
+MEX,Mexico,Member
+FSM,"Micronesia, Federated States of",Not a member
+MDA,"Moldova, Republic of",Member
+MCO,Monaco,Member
+MNG,Mongolia,Member
+MNE,Montenegro,Member
+MSR,Montserrat,Member
+MAR,Morocco,Member
+MOZ,Mozambique,Not a member
+MMR,Myanmar,Not a member
+NAM,Namibia,Member
+NRU,Nauru,Not a member
+NPL,Nepal,Not a member
+NLD,Netherlands,Member
+NCL,New Caledonia,Not a member
+NZL,New Zealand,Member
+NIC,Nicaragua,Not a member
+NER,Niger,Not a member
+NGA,Nigeria,Member
+NIU,Niue,Not a member
+NFK,Norfolk Island,Not a member
+MKD,North Macedonia,Member
+MNP,Northern Mariana Islands,Not a member
+NOR,Norway,Member
+OMN,Oman,Member
+PAK,Pakistan,Member
+PLW,Palau,Not a member
+PSE,"Palestine, State of",Not a member
+PAN,Panama,Member
+PNG,Papua New Guinea,Member
+PRY,Paraguay,Member
+PER,Peru,Member
+PHL,Philippines,Member
+PCN,Pitcairn,Not a member
+POL,Poland,Member
+PRT,Portugal,Member
+PRI,Puerto Rico,Not a member
+QAT,Qatar,Member
+ROU,Romania,Member
+RUS,Russian Federation,Member
+RWA,Rwanda,Not a member
+REU,Réunion,Not a member
+BLM,Saint Barthélemy,Not a member
+SHN,"Saint Helena, Ascension and Tristan da Cunha",Not a member
+KNA,Saint Kitts and Nevis,Member
+LCA,Saint Lucia,Member
+MAF,Saint Martin (French part),Not a member
+SPM,Saint Pierre and Miquelon,Not a member
+VCT,Saint Vincent and the Grenadines,Member
+WSM,Samoa,Member
+SMR,San Marino,Member
+STP,Sao Tome and Principe,Not a member
+SAU,Saudi Arabia,Member
+SEN,Senegal,Member
+SRB,Serbia,Member
+SYC,Seychelles,Member
+SLE,Sierra Leone,Member
+SGP,Singapore,Member
+SXM,Sint Maarten (Dutch part),Not a member
+SVK,Slovakia,Member
+SVN,Slovenia,Member
+SLB,Solomon Islands,Not a member
+SOM,Somalia,Not a member
+ZAF,South Africa,Member
+SGS,South Georgia and the South Sandwich Islands,Not a member
+SSD,South Sudan,Not a member
+ESP,Spain,Member
+LKA,Sri Lanka,Member
+SDN,Sudan,Not a member
+SUR,Suriname,Not a member
+SJM,Svalbard and Jan Mayen,Not a member
+SWE,Sweden,Member
+CHE,Switzerland,Member
+SYR,Syrian Arab Republic,Not a member
+TWN,"Taiwan, Province of China",Not a member
+TJK,Tajikistan,Not a member
+TZA,"Tanzania, United Republic of",Not a member
+THA,Thailand,Member
+TLS,Timor-Leste,Not a member
+TGO,Togo,Member
+TKL,Tokelau,Not a member
+TON,Tonga,Not a member
+TTO,Trinidad and Tobago,Member
+TUN,Tunisia,Member
+TKM,Turkmenistan,Not a member
+TCA,Turks and Caicos Islands,Member
+TUV,Tuvalu,Not a member
+TUR,Türkiye,Member
+UGA,Uganda,Not a member
+UKR,Ukraine,Member
+ARE,United Arab Emirates,Member
+GBR,United Kingdom,Member
+USA,United States,Member
+UMI,United States Minor Outlying Islands,Not a member
+URY,Uruguay,Member
+UZB,Uzbekistan,Member
+VUT,Vanuatu,Not a member
+VEN,"Venezuela, Bolivarian Republic of",Not a member
+VNM,Viet Nam,Member
+VGB,"Virgin Islands, British",Member
+VIR,"Virgin Islands, U.S.",Not a member
+WLF,Wallis and Futuna,Not a member
+ESH,Western Sahara,Not a member
+YEM,Yemen,Not a member
+ZMB,Zambia,Member
+ZWE,Zimbabwe,Not a member
+ALA,Åland Islands,Not a member
